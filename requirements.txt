@@ -1,0 +1,4 @@
+httpx
+web3
+faker
+ua-generator

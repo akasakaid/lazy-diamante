@@ -1,0 +1,6 @@
+*.txt
+!requirements.txt
+*.log
+*.json
+!config.json
+__pycache__
